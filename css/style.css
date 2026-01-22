@@ -90,9 +90,38 @@ ul li {
 
 /* PROJECTS */
 .project {
+  
   margin-bottom: 1.2rem;
 }
 
 .project h3 {
   color: var(--sage);
 }
+keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+section {
+  animation: fadeUp 0.8s ease-out both;
+}
+
+section:hover {
+  transform: translateY(-4px);
+  transition: transform 0.3s ease;
+}
+.project {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project:hover {
+  transform: translateY(-6px);
+}
+
+
