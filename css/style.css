@@ -90,14 +90,19 @@ ul li {
 
 /* PROJECTS */
 .project {
+  
   margin-bottom: 1.2rem;
 }
 
 .project h3 {
   color: var(--sage);
 }
+<<<<<<< HEAD
 
 @keyframes fadeUp {
+=======
+keyframes fadeUp {
+>>>>>>> ac630f44d8aea48cba56f7b0f607dbc93ac92741
   from {
     opacity: 0;
     transform: translateY(20px);
